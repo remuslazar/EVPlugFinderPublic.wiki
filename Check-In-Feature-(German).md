@@ -26,9 +26,9 @@ Apple Watch Benutzer sehen das direkt auf der Watch:
 
 ![Apple Watch Location Notification](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Apple%20Watch%20Notification.png)
 
-Mit einem Klick kann man den Ladelog erstellen, sofern das erfolgreich war.
+Mit einem einzigen Klick kann man einen Check-In Log erstellen, sofern das erfolgreich war.
 
-In anderen Fällen oder dann, wenn man einen Kommentar zu dem Check-In hinterlassen will, bietet sich das erweiterte Check-In Interface in der App:
+In anderen Fällen (z.B. Ladesäule defekt) oder dann, wenn man einen Kommentar zu dem Check-In hinterlassen will, bietet sich das erweiterte Check-In Interface in der App:
 
 ![Check-In](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Check-In.png)
 
