@@ -78,15 +78,15 @@ A: Weil das sowieso aus 2 Gründen notwendig gewesen wäre:
 
 ### Datenschutz
 
-Q: _Speichert die App meine Userdaten, z.B. E-Mail Adresse, wenn ich einen Check-In erstellt?_
+Q: _Speichert die App meine Userdaten, z.B. E-Mail Adresse bei einem Check-In?_
 
-A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welches keine Rückschlüsse auf die z.B. E-Mail Adresse oder weitere persönlichen Daten ermöglicht. Später ist es geplant, dass der Benutzer einen sog. "Nickname" optional eintragen kann, welches dann bei den Check-Ins angezeigt wird.
+A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welcher keine Rückschlüsse auf die z.B. E-Mail Adresse oder weitere persönlichen Daten ermöglicht. Später ist es geplant, dass der Benutzer einen sog. "Nickname" optional eintragen kann, was dann bei den Check-Ins angezeigt wird.
 
 ---
 
 Q: _Muss ich dem iPhone das Location Tracking in Hintergrund erlauben?_
 
-A: Nein, das ist nicht notwendig. Das iPhone zeigt lediglich die Meldung, dass man dort angekommen ist und präsentiert dem User die entsprechenden Actions. Erst wenn der User auf eine Action klickt (z.B. Check-In erstellen), erst dann wird die App von dem Aufenthalt erfahren und die weitere Verarbeitung starten. 
+A: Nein, das ist nicht notwendig. Das iPhone zeigt lediglich die Meldung, dass man dort angekommen ist und präsentiert dem User die entsprechenden Actions. Erst wenn der User auf eine der Actions klickt (z.B. Check-In erstellen), erst dann wird die App von dem Aufenthalt erfahren und die weitere Verarbeitung starten. 
 
 ---
  
