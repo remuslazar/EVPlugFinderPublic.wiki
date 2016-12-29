@@ -68,11 +68,13 @@ A: Das ist technisch möglich und auch so vorgesehen. **Sobald das GE-Verzeichni
 
 Q: _Warum hat man parallel eine weitere Infrastruktur aufgebaut, wo die Check-Ins, welche mit dem iPhone z.B. getätigt werden, gespeichert werden?_
 
-A: Weil das sowieso aus 2 Gründen notwendig gewesen wäre:
+A: Weil das sowieso aus 3 Gründen notwendig gewesen wäre:
 
 1. die App will "Registry agnostic" sein, heißt also, dieses Feature sollte unabhängig von der eingestellten Datenbank/API Endpunkt funktionieren
 
 2. Die Benutzer erwarten heutzutage Push. Mit einer simplen API, wo man die Ladelogs aus der GE-Datenbank per Pull abfragen könnte, kann Push nicht effizient implementiert werden. Die aktuell genutzte Datenbank erlaubt sog. "Stored Queries" auf dem Server, wo der Server dann automatisch Push-Nachrichten dem jew. Endgerät schickt, sobald eine Bedienung zutrifft (z.B. neuer Ladelog für die eigenen Favoriten)
+
+3. Es ist geplant, dass dieses Feature später erweitert wird, sodass z.B. auch "Belegungsinfos" direkt aus der Ladestation selbst, eingebunden werden. V.a. neuere Ladestationen (z.B. Tripple Charger von z.B. ABB) haben entsprechende Schnittstellen und verfügen bereits über eine Internet-Anbindung (welche auch für die Fernwartung verwendet wird).
 
 ---
 
