@@ -4,7 +4,7 @@ Das neue Feature erlaubt sowohl die Anzeige als auch die Erstellung von sog. "La
 
 ## Ziele
 
-* Der Benutzer soll automatisch über für ihn interessante Vorgänge informiert werden (per Push)
+* Der Benutzer soll automatisch, über für ihn interessante Vorgänge, informiert werden (per Push)
 * Usability: die Erstellung eines neuen Check-Ins sollte schnell und intuitiv ablaufen (Einhand-Bedienung, unter 10 Sekunden)
 
 
@@ -12,13 +12,13 @@ Das neue Feature erlaubt sowohl die Anzeige als auch die Erstellung von sog. "La
 
 ### Favoriten einrichten
 
-Man kann bis zu 20 Ladestationen als Favoriten markieren, z.B. Ladestationen, welche man regelmässig besucht. Die Favoriten können in der App verwaltet werden.
+Man kann bis zu 20 Ladestationen als Favoriten markieren z.B., Ladestationen, welche man regelmäßig besucht. Die Favoriten können in der App verwaltet werden.
 
 ![Favoriten](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Favorites%20View.png)
 
 ### Ladestation besuchen
 
-Wenn man eine Ladestation besucht, die als Favorit eingerichtet worden ist, erkennt das iPhone den Aufenthalt und meldet den folgenden Hinweis:
+Wenn man eine Ladestation besucht, welche als Favorit eingerichtet worden ist, erkennt das iPhone den Aufenthalt und meldet den folgenden Hinweis:
 
 ![iPhone Notification](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Notification.png)
 
@@ -28,7 +28,7 @@ Apple Watch Benutzer sehen das direkt auf der Watch:
 
 Mit einem einzigen Klick kann man einen Check-In Log erstellen, sofern das erfolgreich war.
 
-In anderen Fällen (z.B. Ladesäule defekt) oder dann, wenn man einen Kommentar zu dem Check-In hinterlassen will, bietet sich das erweiterte Check-In Interface in der App:
+In anderen Fällen (z.B. Ladesäule defekt) oder dann, wenn man einen Kommentar zu dem Check-In hinterlassen will, bietet sich das erweiterte Check-In Interface in der App an:
 
 ![Check-In](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Check-In.png)
 
@@ -72,7 +72,7 @@ A: Weil das sowieso aus 3 Gründen notwendig gewesen wäre:
 
 1. Die App will "Registry agnostic" sein, bedeutet also, dieses Feature sollte unabhängig von der eingestellten Datenbank/API Endpunkt funktionieren
 
-2. Die Benutzer erwarten heutzutage Push. Mit einer simplen API, womit man die Ladelogs aus der GE-Datenbank per Pull abfragen könnte, kann Push nicht effizient implementiert werden. Die aktuell von der App genutzte Datenbank erlaubt sog. "Stored Queries" auf dem Server, wobei der Server dann automatisch Push-Nachrichten dem jew. Endgerät schickt, sobald eine Bedienung zutrifft (z.B. neuer Ladelog für die eigenen Favoriten)
+2. Die Benutzer erwarten heutzutage Push. Mit einer simplen API, womit man die Ladelogs aus der GE-Datenbank per Pull abfragen könnte, kann mit der Push-Technologie nicht effizient implementiert werden. Die aktuell von der App genutzte Datenbank erlaubt sog. "Stored Queries" auf dem Server, wobei der Server dann automatisch Push-Nachrichten an das jeweilige Endgerät zustellt, sobald eine Bedienung zutrifft (z.B. neuer Ladelog für die eigenen Favoriten)
 
 3. Es ist geplant, dass dieses Feature später erweitert wird, sodass z.B. auch "Belegungsinfos" direkt aus der Ladestation selbst, eingebunden werden. V.a. neuere Ladestationen (z.B. Tripple Charger von z.B. ABB) haben entsprechende Schnittstellen und verfügen bereits über eine Internet-Anbindung (welche auch für die Fernwartung verwendet wird).
 
@@ -80,11 +80,9 @@ A: Weil das sowieso aus 3 Gründen notwendig gewesen wäre:
 
 ### Datenschutz
 
-Q: _Speichert die App meine Benutzerdaten, z.B. E-Mail Adresse bei einem Check-In?_
+Q: _Speichert die App meine Userdaten, z.B. E-Mail Adresse bei einem Check-In?_
 
-A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welcher keine Rückschlüsse auf die z.B. E-Mail Adresse oder weitere persönlichen Daten ermöglicht.
-
-Benutzer können jedoch einen sog. "Nickname" konfigurieren, was dann öffentlich bei dem jew. Eintrag angezeigt wird. Der Name kann durch den Benutzer auch jederzeit geändert oder gelöscht werden, was auch sofort wirksam wird (auch für ältere Einträge des Benutzers).
+A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welcher keine Rückschlüsse auf die E-Mail Adresse oder weitere persönlichen Daten ermöglicht. Später ist es geplant, dass der Benutzer einen sog. "Nickname" optional eintragen kann, welcher dann bei den Check-Ins angezeigt wird.
 
 ---
 
