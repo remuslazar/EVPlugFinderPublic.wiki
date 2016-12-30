@@ -12,7 +12,7 @@ Das neue Feature erlaubt sowohl die Anzeige als auch die Erstellung von sog. "La
 
 ### Favoriten einrichten
 
-Man kann bis zu 20 Ladestationen als Favoriten markieren, z.B. Ladestationen, welche man regelmäßig besucht. Die Favoriten können in der App verwaltet werden.
+Man kann bis zu 20 regelmäßig angefahrene Ladestationen als Favoriten markieren. Die Favoriten können in der App verwaltet werden.
 
 ![Favoriten](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Favorites%20View.png)
 
