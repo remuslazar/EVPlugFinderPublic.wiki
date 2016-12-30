@@ -11,4 +11,4 @@ This Wiki-Content is currently only available in German.
 
 ## Neue Features
 
-* [Check-In Feature](https://github.com/remuslazar/EVPlugFinderPublic/wiki/Check-In-Feature-(German))
+* [Check-In Feature](https://github.com/remuslazar/EVPlugFinderPublic/wiki/Check-In-Feature)
