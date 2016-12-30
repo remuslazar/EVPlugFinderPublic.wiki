@@ -72,7 +72,7 @@ A: Weil das sowieso aus 3 Gründen notwendig gewesen wäre:
 
 1. Die App will "Registry agnostic" sein, bedeutet also, dieses Feature sollte unabhängig von der eingestellten Datenbank/API Endpunkt funktionieren
 
-2. Die Benutzer erwarten heutzutage Push. Mit einer simplen API, womit man die Ladelogs aus der GE-Datenbank per Pull abfragen könnte, kann mit der Push-Technologie nicht effizient implementiert werden. Die aktuell von der App genutzte Datenbank erlaubt sog. "Stored Queries" auf dem Server, wobei der Server dann automatisch Push-Nachrichten an das jeweilige Endgerät zustellt, sobald eine Bedienung zutrifft (z.B. neuer Ladelog für die eigenen Favoriten)
+2. Die Benutzer erwarten heutzutage Push. Mit einer simplen API, womit man die Ladelogs aus der GE-Datenbank per Pull abfragt, kann Push nicht effizient implementiert werden. Die aktuell von der App genutzte Datenbank-Engine erlaubt sog. "Stored Queries" auf dem Server, wobei der Server dann automatisch Push-Nachrichten an das jeweilige Endgerät zustellt, sobald eine Bedienung zutrifft (z.B. neuer Ladelog für die eigenen Favoriten)
 
 3. Es ist geplant, dass dieses Feature später erweitert wird, sodass z.B. auch "Belegungsinfos" direkt aus der Ladestation selbst, eingebunden werden. V.a. neuere Ladestationen (z.B. Tripple Charger von z.B. ABB) haben entsprechende Schnittstellen und verfügen bereits über eine Internet-Anbindung (welche auch für die Fernwartung verwendet wird).
 
