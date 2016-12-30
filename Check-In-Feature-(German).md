@@ -80,9 +80,11 @@ A: Weil das sowieso aus 3 Gründen notwendig gewesen wäre:
 
 ### Datenschutz
 
-Q: _Speichert die App meine Userdaten, z.B. E-Mail Adresse bei einem Check-In?_
+Q: _Speichert die App meine Benutzerdaten, z.B. E-Mail Adresse bei einem Check-In?_
+ 
+A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welcher keine Rückschlüsse auf die z.B. E-Mail Adresse oder weitere persönlichen Daten ermöglicht.
 
-A: Nein, die App bekommt lediglich einen anonymisierten Identifier für den User, welcher keine Rückschlüsse auf die E-Mail Adresse oder weitere persönlichen Daten ermöglicht. Später ist es geplant, dass der Benutzer einen sog. "Nickname" optional eintragen kann, welcher dann bei den Check-Ins angezeigt wird.
+Benutzer können jedoch einen sog. "Nickname" konfigurieren, was dann öffentlich bei dem jew. Eintrag angezeigt wird. Der Name kann durch den Benutzer auch jederzeit geändert oder gelöscht werden, was auch sofort wirksam wird (auch für ältere Einträge des Benutzers).
 
 ---
 
