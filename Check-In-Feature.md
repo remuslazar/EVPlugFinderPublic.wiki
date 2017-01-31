@@ -62,7 +62,7 @@ A: Weil es dafür noch keine API gibt, mit welcher man an die Daten ran kommt.
 
 Q: _Warum werden die Ladelogs nicht im GE-Verzeichnis angezeigt?_
 
-A: Aus dem gleichen Grund. Weil es dafür noch keine API dafür gibt.
+A: Aus dem gleichen Grund. Weil es noch keine API dafür gibt.
 
 ---
 
