@@ -60,7 +60,13 @@ A: Weil es dafür noch keine API gibt, mit welcher man an die Daten ran kommt.
 
 ---
 
-Q: _Ladelogs aus dem GE-Verzeichnis anzeigen? Technisch möglich, wann??_
+Q: _Warum werden die Ladelogs nicht im GE-Verzeichnis angezeigt?_
+
+A: Aus dem gleichen Grund. Weil es dafür noch keine API dafür gibt.
+
+---
+
+Q: _Ladelogs aus dem GE-Verzeichnis anzeigen und dort automatisiert übermitteln? Technisch möglich, wann??_
 
 A: Das ist technisch möglich und auch so vorgesehen. **Sobald das GE-Verzeichnis hier entsprechende Schnittstellen bietet**, wird man die Ladelogs in beiden Richtungen synchronisieren können. Bedeutet also konkret, die Check-Ins, welche die App Benutzer mit dem iPhone gemacht haben, werden ins GE-Verzeichnis eingespielt sowie dortige Einträge für die Benutzer der App verfügbar gemacht. Und das auch mit Push!!
 
