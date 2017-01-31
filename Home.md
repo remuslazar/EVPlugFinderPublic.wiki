@@ -2,6 +2,12 @@ Welcome to the EVPlugFinder wiki!
 
 This Wiki-Content is currently only available in German.
 
+## Projekt Slack
+
+Mit dem folgenden Link kann man sich bis zum 6.2.2017 anmelden:
+
+https://evplugfinder.slack.com/shared_invite/MTM0NzAyMTM1Mzk0LTE0ODU4NTAzNTMtMWI5MWU5YzExYg
+
 ## Weitere Links
 
 * [App-Vorstellung](https://remuslazar.github.io/EVPlugFinder/de/)
