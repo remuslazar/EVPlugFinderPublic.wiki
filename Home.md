@@ -12,7 +12,7 @@ https://evplugfinder.slack.com/shared_invite/MTM0NzAyMTM1Mzk0LTE0ODU4NTAzNTMtMWI
 
 * [JavaScript Widget](https://remuslazar.github.io/EVPlugFinder/checkins/)
 * [App-Vorstellung](https://remuslazar.github.io/EVPlugFinder/de/)
-  * [Anmeldung Test Flight](https://docs.google.com/forms/d/e/1FAIpQLScp6XKD4snKctTEH6J1hyW8yXp9kWcqpF143c3dOJvuUtK64Q/viewform)
+  * [Anmeldung Test Flight](https://goo.gl/forms/jXEzAkNZkvDJCuYP2)
 * [GE Forum, Thread 1](http://www.goingelectric.de/forum/goingelectric-stromtankstellen/neue-native-ios-app-jetzt-mit-ge-anbindung-t20525.html)
 * [GE Forum, Thread 2](http://www.goingelectric.de/forum/ladesaeulen-status/neue-ladestationen-finder-app-fuer-ios-t20449.html)
 
