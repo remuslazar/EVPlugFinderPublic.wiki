@@ -22,11 +22,25 @@
 
 ### Beispiele
 
-| Ladestation                     | chargecards | barrierfree | free_charge |
-| :------------------------------ | :---------: | :---------: | :---------: |
+| Ladestation                     | chargecards | barrierfree | freecharging |
+| :------------------------------ | :---------: | :---------: | :----------: |
 | [Aldi Süd](http://www.goingelectric.de/stromtankstellen/Deutschland/Stuttgart/ALDI-Sued-Galileistrasse-7/8928/)                        | | x | x |
 | [Nationalparkzentrum Ruhestein](http://www.goingelectric.de/stromtankstellen/Deutschland/Baiersbronn-Seebach/Nationalparkzentrum-Ruhestein-Schwarzwaldhochstrasse-2/5742/)   | | | |
 | [EnBW Ladesäule](http://www.goingelectric.de/stromtankstellen/Deutschland/Stuttgart/EnBW-Ladesaeule-Theodor-Heuss-Strasse-2A/2791/) | x | |
+
+### Anmerkungen
+
+#### Ladestation "Nationalparkzentrum Ruhestein"
+
+Aus der Beschreibung des POIs: Ladekarte vor Ort während der Öffnungszeiten des Nationalparkzentrums.
+
+Weitere Ladestationen, die auch in der Form getagged sind:
+
+- "Nur für Restaurant Gäste"
+- "Nur nach vorherigen Anmeldung nutzbar"
+- "Nutzung auf Anfrage"
+
+Diese werden aktuell nur dann angezeigt, wenn man die Filter Optionen "barrierfree" und "chargecards" deaktiviert. Aus diesem Grunde kann man diese beide Filter-Optionen nicht "vereinen".
 
 ## Weiterführende Informationen
 
