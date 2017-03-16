@@ -1,6 +1,6 @@
 ### Zusammenfassung
 
-Check-In Funktionalität sowohl UX als auch funktional erweitern
+Check-In Funktionalität sowohl UX-mässig als auch funktional erweitern
 
 ### Begrifflichkeit
 
@@ -24,8 +24,6 @@ Der User soll auch über die App mehrere Ladepunkte erstellen, wo er sonst lädt
 
 Diese Ladepunkte sind nicht öffentlich und werden auch in der privaten Cloud DB des Users gespeichert. Lediglich der User kann diese Ladepunkte auf der Karte sehen und auch dort Check-Ins erzeugen.
 
-Später kann man eine „share“ Funktionalität erweitern, sodass der Benutzer „Freunde“ bestimmen kann, die dann auch alle (oder eine Untermenge davon) Ladepunkte sehen können.
-
 Von Anfang an könnte man zu diesen Ladepunkte die gleichen Infos strukturiert abfragen, die auch für die Ladepunkte aus dem Verzeichnis von Bedeutung sind, z.B.:
 
 - Titel
@@ -33,6 +31,11 @@ Von Anfang an könnte man zu diesen Ladepunkte die gleichen Infos strukturiert a
 - Beschreibung
 - Zugang
 - Koordinaten
+- (..)
+
+#### mögliche Erweiterungen
+
+Später kann man eine „share“ Funktionalität erweitern, sodass der Benutzer „Freunde“ bestimmen kann, die dann auch alle (oder eine Untermenge davon) Ladepunkte des jew. Users sehen können.
 
 ### User Check-in „Logbuch"
 
