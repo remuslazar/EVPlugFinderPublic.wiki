@@ -77,3 +77,4 @@ Diese werden aktuell nur dann angezeigt, wenn man die Filter Optionen "barrierfr
 
 - [Going Electric API Dokumentation](http://www.goingelectric.de/stromtankstellen/api/dokumentation/)
 - [Forum Beitrag API: Filterung nach „barrierefrei“ und „Ladekarten X,Y“](http://www.goingelectric.de/forum/goingelectric-stromtankstellen/api-filterung-nach-barrierefrei-und-ladekarten-x-y-t22424.html#p488855)
+- [Antwort von @graefe im GE Forum](http://www.goingelectric.de/forum/ladesaeulen-status/neue-ladestationen-finder-app-fuer-ios-t20449-270.html#p493901)
