@@ -28,6 +28,19 @@
 | [Nationalparkzentrum Ruhestein](http://www.goingelectric.de/stromtankstellen/Deutschland/Baiersbronn-Seebach/Nationalparkzentrum-Ruhestein-Schwarzwaldhochstrasse-2/5742/)   | | | |
 | [EnBW Ladesäule](http://www.goingelectric.de/stromtankstellen/Deutschland/Stuttgart/EnBW-Ladesaeule-Theodor-Heuss-Strasse-2A/2791/) | x | |
 
+### Statistiken
+
+Für die folgende Statistik wurde einfach ein Punkt ausgewählt (`lat=48.561489&lng=8.22186`) und aus den Queries lediglich die Anzahl der Ladepunkte verwertet.
+
+| Filter         | Prozent |
+| -------------- | ------- |
+| ohne Filter    | 100 %   |
+| barrierfree    | 43,2 %  |
+| NewMotion      | 33,0 %  |
+| barrierfree+newMotion | 73,6 % |
+
+Aus dem o.g. ergibt sich, dass gut 1/4 der Ladestationen weder "barrierefrei" sind noch mit der NewMotion Karte benutzt werden können.
+
 ### Anmerkungen
 
 #### Ladestation "Nationalparkzentrum Ruhestein"
