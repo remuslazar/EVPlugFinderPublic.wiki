@@ -4,7 +4,7 @@ Der User will eigentlich immer die Ladestationen finden, die er auch nutzen kann
 
 ### Schlussfolgerungen
 
-Daher macht eine Abfrage, wo man mit bestimmten Zugangskarten laden kann, jedoch nicht "ohne" nicht viel Sinn in der App. Diese Art von Abfragen kann man ja weiterhin über die Going Electric Website durchführen, das sind eher Spezialfälle, die man nicht mit der App abdecken will.
+Daher macht eine Abfrage, wo man mit bestimmten Zugangskarten laden kann, jedoch ___ohne die Ladestationen anzuzeigen, wo man gar keine Karte benötigt___, nicht viel Sinn in der App. Diese Art von Abfragen kann man ja weiterhin über die Going Electric Website durchführen, das sind eher Spezialfälle, die man _nicht mit der App abdecken will_.
 
 ## Änderungen
 
