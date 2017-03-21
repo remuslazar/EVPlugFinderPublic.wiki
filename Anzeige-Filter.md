@@ -2,6 +2,10 @@
 
 ![Filter Screenshot](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/Filter_Screenshot_ohne_anmeldung.png)
 
+### Status Quo
+
+Die Filterung in der App wurde seit Build29 wie [hier beschrieben](https://github.com/remuslazar/EVPlugFinderPublic/wiki/Filter-im-Build-29) geändert, sodass die u.g. Probleme dadurch adressiert und gelöst wurden.
+
 ### Probleme
 
 - Filter Title "Ohne Anmeldung" ist Irre führend, das suggeriert dem User, dass man sich für das Laden irgendwie anmelden müsste, was nicht die Semantik entspricht
