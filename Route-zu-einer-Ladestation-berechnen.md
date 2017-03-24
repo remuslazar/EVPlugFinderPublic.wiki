@@ -18,7 +18,9 @@ Die App setzt die aktuell ausgewählte Ladestation systemweit als aktuelle "User
 
 ![](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/iphone_google_maps.jpg)
 
-Apple Maps nutzt diese Info ebenfalls, dort wird sogar die zuletzt angesehene Ladestation auch dann vorgeschlagen, wenn man Apple Maps z.B. neu startet oder wenn man gar nicht von der App EVPlugFinder dorthin wechselt. Das sieht dann so aus:
+Apple Maps nutzt diese Info ebenfalls, dort wird sogar die zuletzt angesehene Ladestation auch dann vorgeschlagen, wenn man Apple Maps z.B. neu startet oder wenn man gar nicht von der App EVPlugFinder dorthin wechselt. Das sieht dann so aus.
+
+Anmerkung: Aldi Süd ist die Ladestation, welche zuletzt in EVPlugFinder ausgewählt worden ist.
 
 ![](https://raw.githubusercontent.com/remuslazar/EVPlugFinderPublic/master/img/iphone_activity_maps.jpg)
 
