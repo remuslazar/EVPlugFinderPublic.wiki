@@ -8,7 +8,7 @@ Nachricht oder E-Mail an [mich](https://github.com/remuslazar), ich sende ein In
 
 ## Weitere Links
 
-* [JavaScript Widget](https://remuslazar.github.io/EVPlugFinder/checkins/)
+* JavaScript Widget (currently not available)
 * [App-Vorstellung](https://remuslazar.github.io/EVPlugFinder/de/)
   * [Anmeldung Test Flight](https://goo.gl/forms/jXEzAkNZkvDJCuYP2)
 * [GE Forum, Thread 1](http://www.goingelectric.de/forum/goingelectric-stromtankstellen/neue-native-ios-app-jetzt-mit-ge-anbindung-t20525.html)
