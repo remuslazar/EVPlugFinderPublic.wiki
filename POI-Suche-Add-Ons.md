@@ -32,5 +32,10 @@ Als neues Features wird die App, zusätzlich zu der Umkreissuche auch eine sog. 
 
 * Neues Segmented Control, der Benutzer kann sich für eine der beiden Möglichkeiten entscheiden
 * Description Text: die gewählte Funktion wird beschrieben.
-* Beschreibungs-Test ist dynamisch, hier wird im "entlang der Route" Modus auch kommuniziert, welches Punkt für den Routen-Ursprung verwendet wird.
 * Im "entlang der Route" Modus wird die Möglichkeit, die aktuelle Position auszuwählen, deaktiviert
+
+#### Beschreibungs-Text ist dynamisch
+
+Beschreibungs-Test ist dynamisch, hier wird im "entlang der Route" Modus auch kommuniziert, welches Punkt für den Routen-Ursprung verwendet wird.
+
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-3.png?raw=true" width="45%">
