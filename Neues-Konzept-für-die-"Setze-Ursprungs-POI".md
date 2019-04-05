@@ -16,8 +16,8 @@ Aktuelle UX
 
 Aktuell unterstützt die App lediglich eine Umkreissuche und das aktuelle UX hat auch einige Defizite, wie in den folgenden Screenshots sichtbar:
 
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-1.png?raw=true" width="35%">
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-2.png?raw=true" width="35%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-1.png?raw=true" width="45%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-2.png?raw=true" width="45%">
 
 
 Along the Route Feature
@@ -25,8 +25,8 @@ Along the Route Feature
 
 Als neues Features wird die App, zusätzlich zu der Umkreissuche auch eine sog. "entlang der Route" Suche, wo Ladestationen entlang einer Route angezeigt werden, implementieren. Hierfür muss der Benutzer das Ziel der Route angeben und die UX sollte das dem User auch kommunizieren, damit er weiß, welche Semantik das POI hat.
 
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-1.png?raw=true" width="35%">
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-2.png?raw=true" width="35%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-1.png?raw=true" width="45%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-2.png?raw=true" width="45%">
 
 ### Features
 
