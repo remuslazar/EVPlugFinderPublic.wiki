@@ -26,16 +26,14 @@ Along the Route Feature
 Als neues Features wird die App, zusätzlich zu der Umkreissuche auch eine sog. "entlang der Route" Suche, wo Ladestationen entlang einer Route angezeigt werden, implementieren. Hierfür muss der Benutzer das Ziel der Route angeben und die UX sollte das dem User auch kommunizieren, damit er weiß, welche Semantik das POI hat.
 
 <img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-1.png?raw=true" width="45%">
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-2.png?raw=true" width="45%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-4.png?raw=true" width="45%">
 
 ### Features
 
 * Neues Segmented Control, der Benutzer kann sich für eine der beiden Möglichkeiten entscheiden
 * Description Text: die gewählte Funktion wird beschrieben.
-* Im "entlang der Route" Modus wird die Möglichkeit, die aktuelle Position auszuwählen, deaktiviert
+* Wenn der User "entlang der Route" ausgewählt hat, wird dynamisch einen 2. Segmented Control eingeblendet, wo der Benutzer wahlweise Start und Ziel eingeben kann. Start ist vorgelegt mit dem letzten POI, was der Benutzer für die Umkreissuche ausgewählt hat. Er kann er aber noch ändern.
+* Sobald der Benutzer hier das Ziel ausgewählt hat, wird die Route berechnet und die Ladestationen entlang der Route werden auf der Karte visualisiert.
 
-#### Beschreibungs-Text ist dynamisch
-
-Beschreibungs-Test ist dynamisch, hier wird im "entlang der Route" Modus auch kommuniziert, welches Punkt für den Routen-Ursprung verwendet wird.
-
-<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-3.png?raw=true" width="45%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-5.png?raw=true" width="45%">
+<img src="/remuslazar/EVPlugFinderPublic/blob/master/img/set-origin-ng-6.png?raw=true" width="45%">
